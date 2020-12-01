@@ -10,11 +10,11 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 
       **Feature 1:** A user can click on an artist and see their songs/discography albums
 
-          +If you click on albums, you can check the songs that are part of the album.
+        If you click on albums, you can check the songs that are part of the album.
 
       **Feature 2:** User can click to a song of their choosing and listen to it using the music player
 
-        * There is a play/pause button
+        There is a play/pause button
 
         * There is a repeat playlist/repeat song button
 

@@ -5,7 +5,7 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 1. Hosting on Heroku (12/07/20)
 
 2. New Account Creation, Login, Guest/Demo Login
-*         Users can sign up, sign in, log out
+* *         Users can sign up, sign in, log out
 *         Users can use a demo login to try the site
 *         Users can't use certain features without logging in (creating chirps & likes)
 3. Create Spotify Specific Features:

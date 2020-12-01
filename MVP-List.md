@@ -8,11 +8,11 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 
 3. Create Spotify Specific Features:
 
-    **Feature 1:** A user can click on an artist and see their songs/discography albums
+      **Feature 1:** A user can click on an artist and see their songs/discography albums
 
-        * If you click on albums, you can check the songs that are part of the album.
+        ..* If you click on albums, you can check the songs that are part of the album.
 
-    **Feature 2:** User can click to a song of their choosing and listen to it using the music player
+      **Feature 2:** User can click to a song of their choosing and listen to it using the music player
 
         * There is a play/pause button
 
@@ -28,8 +28,8 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 
         * There is a song length
 
-    **Feature 3:** A user can search for a song/album/artist.
+      **Feature 3:** A user can search for a song/album/artist.
 
-    **Feature 4:** A user has access to all their playlists and liked songs.
+      **Feature 4:** A user has access to all their playlists and liked songs.
 
 4. Production README

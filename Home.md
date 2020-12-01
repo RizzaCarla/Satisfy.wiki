@@ -2,6 +2,4 @@ Welcome to the Satisfy wiki!
 
 # Satisfy Design Wiki
 
-***
-
-* MVP List
+* [MVP List](https://github.com/RizzaCarla/Satisfy/wiki/MVP-List)

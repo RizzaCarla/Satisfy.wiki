@@ -10,7 +10,7 @@ _Spotify is a digital music subscription service. It has an enormous library of 
     * Users can't use certain features without logging in (ex. listening to a song, adding a song to a playlist, etc.)
 3. Create Spotify Specific Features:
 
-   **Feature 1:** User can choose a song and listen to it using the music player. (12/10/20 | 2 Days)
+    **Feature 1:** User can choose a song and listen to it using the music player. (12/10/20 | 2 Days)
       * There should be a/an:
            * play/pause button,
            * repeat playlist/repeat song button,

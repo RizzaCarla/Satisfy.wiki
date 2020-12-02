@@ -3,8 +3,7 @@
 ```
 {
   entities: {
-    users: {
-      artists: {
+    artists: {
         1: {
          id: 1,
          username: "FrenchKiwiJuice",
@@ -14,21 +13,6 @@
          creator: true,
          artist_name: "FKJ",
          image_url: "https://fakeurl.com",
-         playlist: {
-           1: {
-             id: 1,
-             playlist_name: "Playlist 5",
-             songs: {
-               1: {
-                 id: 2,
-                 song_title: "iFeel",
-                 album_title: "(((0)))",
-                 date_added: 09/21/2020,
-                 liked: true,
-                 total_song_time: 258
-               }
-             }
-           }
          }
        },
        2: {
@@ -43,6 +27,7 @@
          playlist: "Playlist 3"
        },
       }
+    users: {
       3: {
         id: 3,
         username: "Dhiveshan",
@@ -63,6 +48,21 @@
         image_url: "https://fakeurl.com",
         playlist: "Playlist 2"
       }
+    },
+    playlists: {
+      1: {
+        id: 1,
+        playlist_name: "Playlist 5",
+        songs: {
+          1: {
+            id: 2,
+            song_title: "iFeel",
+            album_title: "(((0)))",
+            date_added: 09/21/2020,
+            liked: true,
+            total_song_time: 258
+          }
+       }
     },
     songs: {
       1: {

@@ -32,7 +32,7 @@
       4: {
         id: 4,
         username: "RizzaCarla",
-        email: RizzaMarzo@gmail.com,
+        email: "RizzaMarzo@gmail.com",
         session_token: "74da9sKU7e02ujs87hJWfw",
         password_digest: "115114795278307892358",
         creator: false,

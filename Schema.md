@@ -52,10 +52,10 @@
 | liked_song_id  | integer   | not null, indexed, present, unique |
 | created_at     | datetime  | not null                           |
 | updated_at     | datetime  | not null                           |
-user_id references users
-liked_album_id references liked_album
-liked_song_id references liked_song
+* user_id references users
+* liked_album_id references liked_album
+* liked_song_id references liked_song
 
-index on [:liked_album_id, :user_id], unique: true
-index on [:liked_song_id, :user_id], unique: true
-// We don't need a separate index for chirp_id or user_id because the first index adds it for us.
+* index on [:liked_album_id, :user_id], unique: true
+* index on [:liked_song_id, :user_id], unique: true
+  * We don't need a separate index for chirp_id or user_id because the first index adds it for us.

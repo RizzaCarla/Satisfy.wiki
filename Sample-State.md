@@ -44,24 +44,24 @@
         id: 1,
         song_title: "Ylang Ylang",
         total_song_time: 213,
-        albumId: 1
+        album_id: 1
       },
       2: {
         id: 2,
         song_title: "iFeel",
         total_song_time: 258,
-        albumId: 2
+        album_id: 2
       }
     },
     albums: {
       1: {
         album_title: "Ylang Ylang EP",
-        artistId: 1,
+        artist_id: 1,
         total_album_time: 1270    
       },
       2: {
         album_title: "(((2)))",
-        artistId: 2,
+        artist_id: 2,
         total_album_time: 2407
       }
     },

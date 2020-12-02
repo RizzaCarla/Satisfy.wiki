@@ -21,7 +21,7 @@
   * This boolean can also differentiate between a verified artist/content creator vs a fake account.
 * playlist_id references the playlist the user owns
 
-```## artist```
+## `artist`
 | Column          | Data Type | Validations/Constraints            |
 |-----------------|-----------|------------------------------------|
 | id              | integer   | not null, primary key              |
@@ -34,7 +34,7 @@
 * users who are creators should have access to artist columns
 * artist has one user account
 
-## record labels
+## `record_labels`
 | Column         | Data Type | Validations/Constraints      | 
 |----------------|-----------|------------------------------|
 | id             | integer   | not null, primary key        |
@@ -44,7 +44,7 @@
   * artists has many albums through record labels
   * albums has many artists through record labels
 
-## album
+## `album`
 | Column           | Data Type | Validations/Constraints    |
 |------------------|-----------|----------------------------|
 | id               | integer   | not null, primary key      |
@@ -59,7 +59,7 @@
   * total_album_time will be in seconds
 * index on song_id, presence: true
 
-## song
+## `song`
 | Column          | Data Type | Validations/Constraints    |
 |-----------------|-----------|----------------------------|
 | id              | integer   | not null, primary key      |
@@ -73,7 +73,7 @@
 * total_song_time will be in seconds
 * Song will inherit album's image_url
 
-## likes
+## `likes`
 | Column         | Data Type | Validations/Constraints      | 
 |----------------|-----------|------------------------------|
 | id             | integer   | not null, primary key        |
@@ -84,7 +84,7 @@
 * liked_album_id references an album liked by a user
   * when album is liked, the playlist should populate all the songs of the album inside the new/current playlist.
 
-`## playlist`
+## `playlist`
 | Column         | Data Type | Validations/Constraints            | 
 |----------------|-----------|------------------------------------|
 | id             | integer   | not null, primary key              |

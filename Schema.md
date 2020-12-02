@@ -7,12 +7,14 @@
 | username        | string    | not null, indexed, present, unique |
 | email           | string    | not null, indexed, present, unique |
 | session_token   | string    | not null, indexed, present, unique |
+| creator         | boolean   | not null, inclusion in true/false |
 | password_digest | string    | not null                           |
 | created_at      | datetime  | not null                           |
 | updated_at      | datetime  | not null                           |
 * index on username, presence: true, unique: true
 * index on email, presence: true, unique: true
 * index on session_token, presence: true, unique: true
+* creator checks whether a user is an artist/content creator or a normal user
 
 ## Song
 | Column          | Data Type | Validations/Constraints    |

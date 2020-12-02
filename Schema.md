@@ -7,7 +7,8 @@
 | username        | string    | not null, indexed, present, unique |
 | email           | string    | not null, indexed, present, unique |
 | session_token   | string    | not null, indexed, present, unique |
-| creator         | boolean   | not null, inclusion in true/false |
+| creator         | boolean   | not null, inclusion in true/false  |
+| artist_name     | string    | not null                           |
 | password_digest | string    | not null                           |
 | created_at      | datetime  | not null                           |
 | updated_at      | datetime  | not null                           |
@@ -15,6 +16,10 @@
 * index on email, presence: true, unique: true
 * index on session_token, presence: true, unique: true
 * creator checks whether a user is an artist/content creator or a normal user
+  * This boolean can also differentiate between a verified artist/content creator vs a fake account.
+* artist_name references the stage name of the artist.
+  * If the user is a normal user, this column will be an empty string. 
+  * If the user is an artist/content creator, this column will contain their stage name.
 
 ## Song
 | Column          | Data Type | Validations/Constraints    |

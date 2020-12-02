@@ -10,16 +10,23 @@
 | password_digest | string    | not null                           |
 | created_at      | datetime  | not null                           |
 | updated_at      | datetime  | not null                           |
+* index on username, presence: true, unique: true
+* index on email, presence: true, unique: true
+* index on session_token, presence: true, unique: true
 
 ## Song
-| Column     | Data Type | Validations/Constraints    |
-|------------|-----------|----------------------------|
-| id         | integer   | not null, primary key      |
-| song_title | string    | not null, indexed, present |
-| total_time | integer   | not null, indexed, present |
-| album_id   | integer   | not null, indexed, present |
-| created_at | datetime  | not null                   |
-| updated_at | datetime  | not null                   |
+| Column          | Data Type | Validations/Constraints    |
+|-----------------|-----------|----------------------------|
+| id              | integer   | not null, primary key      |
+| song_title      | string    | not null, indexed, present |
+| total_song_time | integer   | not null, indexed, present |
+| album_id        | integer   | not null, indexed, present |
+| created_at      | datetime  | not null                   |
+| updated_at      | datetime  | not null                   |
+* album_id references the album
+* index on song_title, presence: true
+* index on total_song_time, presence: true
+* index on album_id, presence: true
 
 ## Album
 | Column           | Data Type | Validations/Constraints    |
@@ -30,14 +37,25 @@
 | artist_id        | integer   | not null, indexed, present |
 | created_at       | datetime  | not null                   |
 | updated_at       | datetime  | not null                   |
+* artist_id references the artist
+* index on album_title, presence: true
+* index on total_song_time, presence: true
+* index on artist_id, presence: true
 
 ## Likes
 
-| Column         | Data Type | Validations/Constraints    |
-|----------------|-----------|----------------------------|
-| id             | integer   | not null, primary key      |
-| user_id        | integer   | not null, indexed, present |
-| liked_album_id | integer   | not null, indexed, present |
-| liked_song_id  | integer   | not null, indexed, present |
-| created_at     | datetime  | not null                   |
-| updated_at     | datetime  | not null                   |
+| Column         | Data Type | Validations/Constraints            |
+|----------------|-----------|------------------------------------|
+| id             | integer   | not null, primary key              |
+| user_id        | integer   | not null, indexed, present, unique |
+| liked_album_id | integer   | not null, indexed, present, unique |
+| liked_song_id  | integer   | not null, indexed, present, unique |
+| created_at     | datetime  | not null                           |
+| updated_at     | datetime  | not null                           |
+user_id references users
+liked_album_id references liked_album
+liked_song_id references liked_song
+
+index on [:liked_album_id, :user_id], unique: true
+index on [:liked_song_id, :user_id], unique: true
+// We don't need a separate index for chirp_id or user_id because the first index adds it for us.

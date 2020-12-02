@@ -1,55 +1,74 @@
 ```
 {
   entities: {
-    artists: {
+    users: {
       1: {
         id: 1,
-        name: "FKJ",
-        artistId: 1,
+        username: "FrenchKiwiJuice",
+        email: "frenchkiwijuice@gmail.com",
+        session_token: "74da9DABOthekingQDdygw",
+        password_digest: "678872097456440246833",
+        creator: true,
+        artist_name: "FKJ"
       },
       2: {
         id: 2,
-        name: "bluebirds also like blue potatoes",
-        authorId: 25,
+        username: "JuneMarieezy",
+        email: "JuneMarieezy@gmail.com",
+        session_token: "74da8BABAqgueenQDdygw",
+        password_digest: "45216321164856123461",
+        creator: true,
+        artist_name: "(((0)))"
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: "Dhiveshan",
+        email: "DhiveshanChetty@gmail.com",
+        session_token: "74djd8sLAq93KeI1Ddygw",
+        password_digest: "51648951554124751245",
+        creator: false,
+        artist_name: ""
+      },
+      4: {
+        id: 4,
+        username: "RizzaCarla",
+        email: RizzaMarzo@gmail.com,
+        session_token: "74da9sKU7e02ujs87hJWfw",
+        password_digest: "115114795278307892358",
+        creator: false,
+        artist_name: ""
       }
     },
     songs: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        song_title: "Ylang Ylang",
+        total_song_time: 213,
+        albumId: 1
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        song_title: "iFeel",
+        total_song_time: 258,
+        albumId: 2
       }
     },
     albums: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      1: {
+        album_title: "Ylang Ylang EP",
+        artistId: 1,
+        total_album_time: 1270    
       },
-      25: {
+      2: {
         id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        artistId: 2,
+        total_album_time: 2407
       }
     },
   },
   errors: {
     login: ["Incorrect username/password combination"]
   },
-  session: { currentUserId: 8 }
+  session: { currentUserId: 4 }
 }
 ```

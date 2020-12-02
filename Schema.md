@@ -1,6 +1,6 @@
 # Satisfy Schema (Under Construction)
 
-```## user```
+## `user`
 | Column          | Data Type | Validations/Constraints            |
 |-----------------|-----------|------------------------------------|
 | id              | integer   | not null, primary key              |

@@ -1,7 +1,7 @@
 # Satisfy Schema
 
 **<div align="center">Song</div>**
-
+<div align="center">
 | Column     | Data Type | Validations/Constraints    |
 |------------|-----------|----------------------------|
 | id         | integer   | not null, primary key      |
@@ -10,3 +10,4 @@
 | album_id   | integer   | not null, indexed, present |
 | created_at | datetime  | not null                   |
 | updated_at | datetime  | not null                   |
+</div>

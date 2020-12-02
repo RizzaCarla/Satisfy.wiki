@@ -1,7 +1,24 @@
 ```
 {
   entities: {
-    chirps: {
+    artists: {
+      1: {
+        id: 1,
+        name: "FKJ",
+        artistId: 1,
+      },
+      2: {
+        id: 2,
+        name: "bluebirds also like blue potatoes",
+        authorId: 25,
+      },
+      3: {
+        id: 3,
+        body: "bluebirds are more like fruit",
+        authorId: 11,
+      }
+    },
+    songs: {
       1: {
         id: 1,
         body: "bluebirds like blueberries",
@@ -18,7 +35,7 @@
         authorId: 11,
       }
     },
-    users: {
+    albums: {
       11: {
         id: 11,
         username: "blue_macaw",       
@@ -30,14 +47,9 @@
       }
     },
   },
-  ui: {
-    loading: true/false,
-    modal: true/false
-  },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username/password combination"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 8 }
 }
 ```

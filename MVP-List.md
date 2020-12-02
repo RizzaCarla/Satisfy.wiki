@@ -22,11 +22,11 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 
     **Feature 2:** A user has access to an artist's songs/discography albums inside an artist's page. (12/14/20 | 2 Day)
      * If a user clicks an artist, it lists:
-           * the artist name,
-           * monthly listeners,
-           * a play button,
-           * the artist's most popular songs as a playlist, and
-           * the artist's discography albums.
+          * the artist name,
+          * monthly listeners,
+          * a play button,
+          * the artist's most popular songs as a playlist, and
+          * the artist's discography albums.
      * If a user clicks on an album, it lists:
            * the album name,
            * the artist, year, number of songs, total length of the album,

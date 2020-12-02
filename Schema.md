@@ -31,7 +31,7 @@
 | created_at       | datetime  | not null                   |
 | updated_at       | datetime  | not null                   |
 
-## Liked
+## Likes
 
 | Column         | Data Type | Validations/Constraints    |
 |----------------|-----------|----------------------------|

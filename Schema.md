@@ -1,6 +1,6 @@
 # Satisfy Schema
 
-##                      Song
+## Song
 | Column     | Data Type | Validations/Constraints    |
 |------------|-----------|----------------------------|
 | id         | integer   | not null, primary key      |

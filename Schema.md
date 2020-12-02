@@ -7,6 +7,7 @@
 | username        | string    | not null, indexed, present, unique |
 | email           | string    | not null, indexed, present, unique |
 | session_token   | string    | not null, indexed, present, unique |
+| image_url       | string    | not null, present                  |
 | creator         | boolean   | not null, inclusion in true/false  |
 | artist_name     | string    | not null                           |
 | password_digest | string    | not null                           |
@@ -35,6 +36,7 @@
 * index on total_song_time, presence: true
 * index on album_id, presence: true
 * total_song_time will be in seconds
+* Song will inherit album's image_url
 
 ## Album
 | Column           | Data Type | Validations/Constraints    |
@@ -43,6 +45,7 @@
 | album_title      | string    | not null, indexed, present |
 | total_album_time | integer   | not null, indexed, present |
 | artist_id        | integer   | not null, indexed, present |
+| image_url        | string    | not null, present          |
 | created_at       | datetime  | not null                   |
 | updated_at       | datetime  | not null                   |
 * artist_id references the artist
@@ -53,12 +56,13 @@
 
 ## Likes
 
-| Column         | Data Type | Validations/Constraints            |
+| Column         | Data Type | Validations/Constraints            | 
 |----------------|-----------|------------------------------------|
 | id             | integer   | not null, primary key              |
 | user_id        | integer   | not null, indexed, present, unique |
 | liked_album_id | integer   | not null, indexed, present, unique |
 | liked_song_id  | integer   | not null, indexed, present, unique |
+| playlist_id    | integer   | not null, indexed, present, unique |
 | created_at     | datetime  | not null                           |
 | updated_at     | datetime  | not null                           |
 * user_id references users
@@ -67,3 +71,9 @@
 * index on [:liked_album_id, :user_id], unique: true
 * index on [:liked_song_id, :user_id], unique: true
   * We don't need a separate index for liked_album_id or liked_song_id from user_id because the first index adds it for us.
+
+## Playlist
+| Column         | Data Type | Validations/Constraints            | 
+|----------------|-----------|------------------------------------|
+| id             | integer   | not null, primary key              |
+| owner_id       | integer   | not null, indexed, present         |

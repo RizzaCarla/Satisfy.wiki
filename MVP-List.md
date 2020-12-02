@@ -28,10 +28,10 @@ _Spotify is a digital music subscription service. It has an enormous library of 
           * the artist's most popular songs as a playlist, and
           * the artist's discography albums.
      * If a user clicks on an album, it lists:
-           * the album name,
-           * the artist, year, number of songs, total length of the album,
-           * a play button, and
-           * the songs that are part of the album as a playlist.
+          * the album name,
+          * the artist, year, number of songs, total length of the album,
+          * a play button, and
+          * the songs that are part of the album as a playlist.
 
     **Feature 3:** A user has access to all their playlists and liked songs. (12/16/20 | 1 Day)
      * After a user clicks on a playlist or liked songs, the user should see all of the songs previously added.

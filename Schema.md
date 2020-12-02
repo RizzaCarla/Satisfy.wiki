@@ -34,6 +34,7 @@
 * index on song_title, presence: true
 * index on total_song_time, presence: true
 * index on album_id, presence: true
+* total_song_time will be in seconds
 
 ## Album
 | Column           | Data Type | Validations/Constraints    |
@@ -48,6 +49,7 @@
 * index on album_title, presence: true
 * index on total_song_time, presence: true
 * index on artist_id, presence: true
+* total_album_time will be in seconds
 
 ## Likes
 

@@ -22,7 +22,7 @@
 * playlist_id references the playlist the user owns
 
 ## `artist`
-**| Column          | Data Type | Validations/Constraints            |**
+| **Column**          | **Data Type** | **Validations/Constraints**            |
 |-----------------|-----------|------------------------------------|
 | id              | integer   | not null, primary key              |
 | artist_name     | string    | not null                           |
@@ -35,7 +35,7 @@
 * artist has one user account
 
 ## `record_labels`
-**| Column         | Data Type | Validations/Constraints      | **
+| **Column**         | **Data Type** | **Validations/Constraints**      | 
 |----------------|-----------|------------------------------|
 | id             | integer   | not null, primary key        |
 | album_id       | integer   | not null, indexed, present   |
@@ -45,8 +45,8 @@
   * albums has many artists through record labels
 
 ## `album`
-**| Column           | Data Type | Validations/Constraints    |**
-**|------------------|-----------|----------------------------|**
+| **Column**           | **Data Type** | **Validations/Constraints**    |
+|------------------|-----------|----------------------------|
 | id               | integer   | not null, primary key      |
 | album_title      | string    | not null, indexed, present |
 | total_album_time | integer   | not null, indexed, present |
@@ -60,8 +60,8 @@
 * index on song_id, presence: true
 
 ## `song`
-**| Column          | Data Type | Validations/Constraints    |**
-**|-----------------|-----------|----------------------------|**
+| **Column**          | **Data Type** | **Validations/Constraints**    |
+|-----------------|-----------|----------------------------|
 | id              | integer   | not null, primary key      |
 | song_title      | string    | not null, indexed, present |
 | total_song_time | integer   | not null, indexed, present |
@@ -74,8 +74,8 @@
 * Song will inherit album's image_url
 
 ## `likes`
-**| Column         | Data Type | Validations/Constraints      | **
-**|----------------|-----------|------------------------------|**
+| **Column**         | **Data Type** | **Validations/Constraints**      |
+|----------------|-----------|------------------------------|
 | id             | integer   | not null, primary key        |
 | song_id        | integer   | not null, indexed, present   |
 | playlist_id    | integer   | not null, indexed, present   |
@@ -85,8 +85,8 @@
   * when album is liked, the playlist should populate all the songs of the album inside the new/current playlist.
 
 ## `playlist`
-**| Column         | Data Type | Validations/Constraints            | **
-**|----------------|-----------|------------------------------------|**
+| **Column**         | **Data Type** | **Validations/Constraints**            |
+|----------------|-----------|------------------------------------|
 | id             | integer   | not null, primary key              |
 | liked_song_id  | integer   | not null, indexed, present, unique |
 * liked_song_id references songs liked by a user

@@ -1,6 +1,6 @@
 # Satisfy Schema
 
-                      **Song**
+<div align="center">Song</div>
 
 | Column     | Data Type | Validations/Constraints    |
 |------------|-----------|----------------------------|

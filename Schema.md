@@ -1,4 +1,4 @@
-# Satisfy Schema
+# Satisfy Schema (Under Construction)
 
 ## User
 | Column          | Data Type | Validations/Constraints            |
@@ -77,22 +77,16 @@
 | Column         | Data Type | Validations/Constraints      | 
 |----------------|-----------|------------------------------|
 | id             | integer   | not null, primary key        |
-| song_id       | integer   | not null, indexed, present   |
-| playlist_id      | integer   | not null, indexed, present   |
-* Likes create has many associations between playlists and songs
-  * artists has many albums through record labels
-  * albums has many artists through record labels
+| song_id        | integer   | not null, indexed, present   |
+| playlist_id    | integer   | not null, indexed, present   |
+| album_id       | integer   | not null, indexed, present   |
+* Likes create has many associations between playlists, albums, and songs
+* liked_album_id references an album liked by a user
+  * when album is liked, the playlist should populate all the songs of the album inside the new/current playlist.
 
 ## Playlist
 | Column         | Data Type | Validations/Constraints            | 
 |----------------|-----------|------------------------------------|
 | id             | integer   | not null, primary key              |
-| liked_album_id | integer   | not null, indexed, present, unique |
 | liked_song_id  | integer   | not null, indexed, present, unique |
-* liked_album_id references an album liked by a user
-  * when album is liked, the playlist should populate all the songs of the album inside the new/current playlist.
 * liked_song_id references songs liked by a user
-* index on [:liked_album_id, :user_id], unique: true
-* index on [:liked_song_id, :user_id], unique: true
-  * We don't need a separate index for liked_album_id or liked_song_id from user_id because the first index adds it for us.
-

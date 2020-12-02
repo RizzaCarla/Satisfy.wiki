@@ -34,7 +34,7 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 
     **Feature 3:** A user has access to all their playlists and liked songs. (12/16/20 | 1 Day)
      * After a user clicks on a playlist or liked songs, the user should see all of the songs previously added.
-           * The order of the songs will be from the most recent to the oldest song added.
+          * The order of the songs will be from the most recent to the oldest song added.
      * The playlist should include: ids, title, album, date added, a heart button to like/unlike, and the length of the song.
 
     **Feature 4:** A user can search for a song/album/artist. (12/17/20 | 1 Day)

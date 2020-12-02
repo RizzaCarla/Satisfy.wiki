@@ -1,7 +1,7 @@
 # Satisfy Schema (Under Construction)
 
 ## `user`
-**| Column          | Data Type | Validations/Constraints            |**
+| **Column**         | **Data Type** | **Validations/Constraints**            |
 |-----------------|-----------|------------------------------------|
 | id              | integer   | not null, primary key              |
 | username        | string    | not null, indexed, present, unique |

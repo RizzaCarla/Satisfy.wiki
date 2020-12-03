@@ -108,6 +108,7 @@
 |----------------|-----------|------------------------------------|
 | `id`           | integer   | not null, primary key              |
 | `total_length` | integer   | not null, present                  |
+| `playlist_name`| integer   | not null, present                  |
 | `author_id`    | integer   | not null, indexed, present, unique |
 * `belongs_to`: user
 * `has_many`: likes

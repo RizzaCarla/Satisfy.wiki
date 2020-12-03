@@ -1,21 +1,18 @@
 * `/`
   * `Main`
+  * playerComponent
+  * navComponent
 * `/login`
   * `SessionForm`
 * `/signup`
   *` SessionForm`
 * `/search`
   * `SearchComponent`
-    * `ShowSongResult`
-    * `ShowArtistResult`
-    * `ShowAlbumResult`
-    * `ShowPlaylistResult`
-* `/users/playlists`
-  * `PlaylistsIndex`
-* `/users/albums`
-  * `AlbumsIndex`
-* `/users/artists`
-  * `ArtistsIndex`
+    * ResultIndex
+      * `ShowSongResult`
+      * `ShowArtistResult`
+      * `ShowAlbumResult`
+      * `ShowPlaylistResult`
 * `/collection/playlists/new`
    * `PlaylistForm`
 * `/collection/liked-songs`

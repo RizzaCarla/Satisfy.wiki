@@ -2,7 +2,7 @@
 
 ## `user`
 | **Column**         | **Data Type** | **Validations/Constraints**            |
-|-----------------|-----------|------------------------------------|
+|-------------------|-----------|------------------------------------|
 | `id`              | integer   | not null, primary key              |
 | `username`        | string    | not null, indexed, present, unique |
 | `email`           | string    | not null, indexed, present, unique |
@@ -24,7 +24,7 @@
 
 ## `artist`
 | **Column**          | **Data Type** | **Validations/Constraints**            |
-|-----------------|-----------|------------------------------------|
+|-------------------|-----------|------------------------------------|
 | `id`              | integer   | not null, primary key              |
 | `artist_name`     | string    | not null                           |
 | `user_id`         | string    | not null                           |
@@ -32,23 +32,23 @@
 | `updated_at`      | datetime  | not null                           |
 
 * `artist_name` references the stage name of the artist.
-* `user_id` references the artist's user account
 * has one user account
+  * `user_id` references the artist's user account
 
 ## `record_labels`
 | **Column**         | **Data Type** | **Validations/Constraints**      | 
-|----------------|-----------|------------------------------|
+|------------------|-----------|------------------------------|
 | `id`             | integer   | not null, primary key        |
 | `album_id`       | integer   | not null, indexed, present   |
 | `artist_id`      | integer   | not null, indexed, present   |
 
 * `record_labels` table creates has many associations between album and artist
-  * `has_many`: albums through `record_labels`
-  * `has_many`: artists through `record_labels`
+  * `has_many`: albums `through:` `record_labels`
+  * `has_many`: artists `through:` `record_labels`
 
 ## `album`
 | **Column**           | **Data Type** | **Validations/Constraints**    |
-|------------------|-----------|----------------------------|
+|--------------------|-----------|----------------------------|
 | `id`               | integer   | not null, primary key      |
 | `album_title`      | string    | not null, indexed, present |
 | `total_album_time` | integer   | not null, indexed, present |
@@ -88,6 +88,6 @@
 | **Column**         | **Data Type** | **Validations/Constraints**            |
 |----------------|-----------|------------------------------------|
 | id             | integer   | not null, primary key              |
-| songs  | integer   | not null, indexed, present, unique |
-* `has_many`: songs through liked_songs
-* `has_many`: albums through liked_albums
+| songs          | integer   | not null, indexed, present, unique |
+* `has_many`: songs `through:` liked_songs
+* `has_many`: albums `through:` liked_albums

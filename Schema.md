@@ -85,9 +85,9 @@
 * `has_many`: collaborations
 * `has_many`: featured_artists `through:` collaborations
 * `belongs_to`: album
+* `song_title` references the song name
 * total_song_time will be in seconds
 * Song will inherit album's image_url
-* `song_title` references the song name
 
 ## `likes`
 | **Column**             | **Data Type** | **Validations/Constraints**      |

@@ -15,13 +15,13 @@ _Spotify is a digital music subscription service. It has an enormous library of 
   **Feature 1:** User can choose a song and listen to it using the music player. (12/10/20 | 2 Days)
 
    * There should be a/an:
-    * play/pause button,
-    * repeat playlist/repeat song button,
-    * view queue button that shows the songs in queue,
-    * shuffle button,
-    * next/back button,
-    * add to liked songs button, and
-    * bar & time that indicates the song length.
+     * play/pause button,
+     * repeat playlist/repeat song button,
+     * view queue button that shows the songs in queue,
+     * shuffle button,
+     * next/back button,
+     * add to liked songs button, and
+     * bar & time that indicates the song length.
 
   **Feature 2:** A user has access to an artist's songs/albums inside an artist's page. (12/14/20 | 2 Day)
 

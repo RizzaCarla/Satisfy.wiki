@@ -1,26 +1,22 @@
 # Satisfy Schema (Under Construction)
 
 ## `user`
-| **Column**         | **Data Type** | **Validations/Constraints**            |
-|-------------------|-----------|------------------------------------|
-| `id`              | integer   | not null, primary key              |
-| `username`        | string    | not null, indexed, present, unique |
-| `email`           | string    | not null, indexed, present, unique |
-| `session_token`   | string    | not null, indexed, present, unique |
-| `playlist_id`     | integer   | not null, indexed, present         |
-| `password_digest` | string    | not null, present                  |
-| `image_url`       | string    | not null, present                  |
-| `creator`         | boolean   | not null, inclusion in true/false  |
-| `created_at`      | datetime  | not null                           |
-| `updated_at`      | datetime  | not null                           |
+| **Column**        | **Data Type** | **Validations/Constraints**        |
+|-------------------|---------------|------------------------------------|
+| `id`              | integer       | not null, primary key              |
+| `username`        | string        | not null, indexed, present, unique |
+| `email`           | string        | not null, indexed, present, unique |
+| `session_token`   | string        | not null, indexed, present, unique |
+| `password_digest` | string        | not null, present                  |
+| `image_url`       | string        | not null, present                  |
+| `creator`         | boolean       | not null, inclusion in true/false  |
+| `created_at`      | datetime      | not null                           |
+| `updated_at`      | datetime      | not null                           |
 
-* index on `username`, presence: true, unique: true
-* index on `email`, presence: true, unique: true
-* index on `session_token`, presence: true, unique: true
-* index on `playlist_id`, presence: true
-* `creator` checks whether a user is an artist/content creator or a normal user
-  * This boolean can also differentiate between a verified artist/content creator vs a fake account.
-* `user` has many  `playlist_id`
+* `creator` checks whether a user is an artist or a normal user
+  * This boolean can also differentiate between a verified artist vs a fake account.
+* `has_many`: playlists
+* `has one`: artist_persona
 
 ## `artist`
 | **Column**          | **Data Type** | **Validations/Constraints**            |
@@ -32,8 +28,8 @@
 | `updated_at`      | datetime  | not null                           |
 
 * `artist_name` references the stage name of the artist.
-* has one user account
-  * `user_id` references the artist's user account
+* `belongs_to`: one_user
+
 
 ## `record_labels`
 | **Column**         | **Data Type** | **Validations/Constraints**      | 
@@ -88,6 +84,5 @@
 | **Column**         | **Data Type** | **Validations/Constraints**            |
 |----------------|-----------|------------------------------------|
 | id             | integer   | not null, primary key              |
-| songs          | integer   | not null, indexed, present, unique |
-* `has_many`: songs `through:` liked_songs
-* `has_many`: albums `through:` liked_albums
+| `author_id`    | integer   | not null, indexed, present, unique |
+* `belongs_to`: user

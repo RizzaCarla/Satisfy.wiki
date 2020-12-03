@@ -5,3 +5,5 @@ Welcome to the Satisfy wiki!
 * [MVP List](https://github.com/RizzaCarla/Satisfy/wiki/MVP-List)
 * [Schema](https://github.com/RizzaCarla/Satisfy/wiki/Schema)
 * [Sample State](https://github.com/RizzaCarla/Satisfy/wiki/Sample-State)
+* [Backend Routes & Components](https://github.com/RizzaCarla/Satisfy/wiki/Backend-Routes-&-Components)
+* [FrontEnd Routes](https://github.com/RizzaCarla/Satisfy/wiki/Frontend-Routes)

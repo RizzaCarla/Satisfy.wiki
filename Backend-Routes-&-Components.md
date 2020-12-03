@@ -1,19 +1,28 @@
-Backend Routes
-HTML
-GET / StaticPagesController#root
-API Endpoints
-users
-GET /api/users - returns the user information of displayed chirps and for the User Search feature
-POST /api/users - sign up
-session
-POST /api/session - log in
-DELETE /api/session - log out
-chirps
-GET /api/chirps - returns relevant chirps (filtered by data/params)
-GET /api/chirps/:id - returns chirp
-POST /api/chirps - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
-likes
-POST /api/chirps/:chirp_id/likes - like a chirp
-DELETE /api/chirps/:chirp_id/likes - unlike a chirp
+## HTML
+* `GET / StaticPagesController#root`
+## API Endpoints
+### users
+* `GET /api/users - returns the user's library`
+* `POST /api/users - sign up`
+### session
+* `POST /api/session - log in`
+* `DELETE /api/session - log out`
+### playlists
+* `GET /api/playlists - returns relevant playlists (filtered by data/params)`
+* `GET /api/playlists/:id - returns playlist`
+* `POST /api/playlists - creates a playlist`
+* `PATCH /api/playlists/:id - edit a playlist`
+* `DELETE /api/playlists/:id - remove a playlist`
+### songs
+* `GET /api/songs - returns relevant song (filtered by data/params)`
+* `GET /api/songs/:id - returns song`
+### albums
+* `GET /api/albums - returns relevant album (filtered by data/params)`
+* `GET /api/albums/:id - returns album`
+### artists
+* `GET /api/artists - returns relevant artist (filtered by data/params)`
+* `GET /api/artists/:id - returns artist`
+### searches
+* `GET /api/searches - returns empty (filtered by data/params)` 
+  * Bonus: returns genres
+* `GET /api/searches/${search_value} - returns artist`

@@ -60,7 +60,7 @@
       1: {
         id: 1,
         songTitle: "Ylang Ylang",
-        totalSongTime: 213,
+        totalSongTime: 213, (change to time)
         albumId: 1
       },
       2: {

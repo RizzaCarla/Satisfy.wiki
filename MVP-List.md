@@ -2,7 +2,7 @@
 
 _Spotify is a digital music subscription service. It has an enormous library of songs available to its subscribers. A user can search for their favorite artist, a specific album, a song, or look for a recommendation based on their taste. They can also save songs in their playlists and share them with friends. Most importantly, you can listen to any song you like anywhere since it’s integrated into a variety of platforms._
 
-1. Hosting on Heroku (12/07/20)
+## 1. Hosting on Heroku (12/07/20)
 
 2. New Account Creation, Login, Guest/Demo Login (12/08/20 | 2 Days)
     * Users can sign up, sign in, log out

@@ -4,92 +4,88 @@
 {
   entities: {
     artists: {
-        1: {
-         id: 1,
-         username: "FrenchKiwiJuice",
+      1: {
+        id: 1,
+        username: "FrenchKiwiJuice",
          email: "frenchkiwijuice@gmail.com",
-         session_token: "74da9DABOthekingQDdygw",
-         password_digest: "678872097456440246833",
-         creator: true,
-         artist_name: "FKJ",
-         image_url: "https://fakeurl.com",
-         }
-       },
-       2: {
-         id: 2,
-         username: "JuneMarieezy",
-         email: "JuneMarieezy@gmail.com",
-         session_token: "74da8BABAqgueenQDdygw",
-         password_digest: "45216321164856123461",
-         creator: true,
-         artist_name: "(((0)))",
-         image_url: "https://fakeurl.com",
-         playlist: "Playlist 3"
-       },
+          sessionToken: "74da9DABOthekingQDdygw",
+          passwordDigest: "678872097456440246833",
+          creator: true,
+          artistName: "FKJ",
+          imageUrl: "https://fakeurl.com",
+          userID: 11
+      },
+      2: {
+        id: 2,
+        username: "JuneMarieezy",
+        email: "JuneMarieezy@gmail.com",
+        sessionTen: "74da8BABAqgueenQDdygw",
+        passwordDigest: "45216321164856123461",
+        creator: true,
+        artistName: "(((0)))",
+        imageUrl: "https://fakeurl.com",
+        playlist: "Playlist 3",
+        userID: 12
       }
+    },
     users: {
       3: {
         id: 3,
         username: "Dhiveshan",
         email: "DhiveshanChetty@gmail.com",
-        session_token: "74djd8sLAq93KeI1Ddygw",
-        password_digest: "51648951554124751245",
+        sessionToken: "74djd8sLAq93KeI1Ddygw",
+        passwordDigest: "51648951554124751245",
         creator: false,
-        image_url: "https://fakeurl.com",
+        imageUrl: "https://fakeurl.com",
         playlist: "Playlist 1"
       },
       4: {
         id: 4,
         username: "RizzaCarla",
         email: "RizzaMarzo@gmail.com",
-        session_token: "74da9sKU7e02ujs87hJWfw",
-        password_digest: "115114795278307892358",
+        sessionToken: "74da9sKU7e02ujs87hJWfw",
+        passwordDigest: "115114795278307892358",
         creator: false,
-        image_url: "https://fakeurl.com",
+        imageUrl: "https://fakeurl.com",
         playlist: "Playlist 2"
       }
     },
     playlists: {
       1: {
         id: 1,
-        playlist_name: "Playlist 5",
-        songs: {
-          1: {
-            id: 2,
-            song_title: "iFeel",
-            album_title: "(((0)))",
-            date_added: 09/21/2020,
-            liked: true,
-            total_song_time: 258
-          }
-       }
+        playlistName: "Playlist 5",
+        authorId: 4,
+        totalLength: 452104
+      }
     },
     songs: {
       1: {
         id: 1,
-        song_title: "Ylang Ylang",
-        total_song_time: 213,
-        album_id: 1
+        songTitle: "Ylang Ylang",
+        totalSongTime: 213,
+        albumId: 1
       },
       2: {
         id: 2,
-        song_title: "iFeel",
-        total_song_time: 258,
-        album_id: 2
+        songTitle: "iFeel",
+        totalSongTime: 258,
+        albumId: 2
       }
     },
     albums: {
       1: {
-        album_title: "Ylang Ylang EP",
-        artist_id: 1,
-        total_album_time: 1270    
+        albumTitle: "Ylang Ylang EP",
+        artistId: 1,
+        imageUrl: "https://fakeurl.com",
+        totalAlbumTime: 1270
       },
       2: {
-        album_title: "(((2)))",
-        artist_id: 2,
-        total_album_time: 2407
+        albumTitle: "(((2)))",
+        artistId: 2,
+        imageUrl: "https://fakeurl.com",
+        totalAlbumTime: 2407
       }
-    },
+    }
   },
   errors: {
     login: ["Incorrect username/password combination"]

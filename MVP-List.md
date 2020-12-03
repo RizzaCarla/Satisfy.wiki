@@ -28,7 +28,7 @@ _Spotify is a digital music subscription service. It has an enormous library of 
           * the artist's albums.
      * If a user clicks on an album, it lists:
           * the album name,
-          * the artist, year, number of songs, total length of the album,
+          * the artist, number of songs, total length of the album,
           * a play button, and
           * the songs that are part of the album as a playlist.
 

@@ -5,13 +5,13 @@
       1: {
         id: 1,
         username: "FrenchKiwiJuice",
-         email: "frenchkiwijuice@gmail.com",
-          sessionToken: "74da9DABOthekingQDdygw",
-          passwordDigest: "678872097456440246833",
-          creator: true,
-          artistName: "FKJ",
-          imageUrl: "https://fakeurl.com",
-          userID: 11
+        email: "frenchkiwijuice@gmail.com",
+        sessionToken: "74da9DABOthekingQDdygw",
+        passwordDigest: "678872097456440246833",
+        creator: true,
+        artistName: "FKJ",
+        imageUrl: "https://fakeurl.com",
+        userID: 11
       },
       2: {
         id: 2,

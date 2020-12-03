@@ -74,29 +74,29 @@
 ## `song`
 | **Column**          | **Data Type** | **Validations/Constraints**    |
 |-----------------|-----------|----------------------------|
-| id              | integer   | not null, primary key      |
-| album_id        | string    | not null, indexed, present |
-| song_title      | string    | not null, indexed, present |
-| total_song_time | integer   | not null, indexed, present |
-| created_at      | datetime  | not null                   |
-| updated_at      | datetime  | not null                   |
+| `id`              | integer   | not null, primary key      |
+| `album_id`        | string    | not null, indexed, present |
+| `song_title`      | string    | not null, indexed, present |
+| `total_song_time` | integer   | not null, indexed, present |
+| `created_at`      | datetime  | not null                   |
+| `updated_at`      | datetime  | not null                   |
 
 * `has_many`: likes
 * `has_many`: collaborations
 * `has_many`: featured_artists `through:` collaborations
 * `belongs_to`: album
 * `song_title` references the song name
-* total_song_time will be in seconds
-* Song will inherit album's image_url
+* `total_song_time` will be in seconds
+* Song will inherit album's `image_url`
 
 ## `likes`
 | **Column**             | **Data Type** | **Validations/Constraints**      |
 |----------------------|-----------|------------------------------|
-| id                   | integer   | not null, primary key        |
-| liked_song_id        | integer   | not null, indexed, present   |
-| liked_playlist_id    | integer   | not null, indexed, present   |
-| liked_album_id       | integer   | not null, indexed, present   |
-| user_id              | integer   | not null, indexed, present   |
+| `id`                   | integer   | not null, primary key        |
+| `liked_song_id`        | integer   | not null, indexed, present   |
+| `liked_playlist_id`    | integer   | not null, indexed, present   |
+| `liked_album_id`       | integer   | not null, indexed, present   |
+| `user_id`              | integer   | not null, indexed, present   |
 
 * `belongs_to`: playlist
 * `belongs_to`: song

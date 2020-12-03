@@ -16,19 +16,19 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 
    * There should be a/an:
      * play/pause button,
-     * repeat playlist/repeat song button,
-     * view queue button that shows the songs in queue,
-     * shuffle button,
-     * next/back button,
-     * add to liked songs button, and
+     * repeat playlist/repeat song button, (Bonus)
+     * view queue button that shows the songs in queue, (Bonus)
+     * shuffle button, (Bonus)
+     * next/back button, 
      * bar & time that indicates the song length.
 
   **Feature 2:** A user has access to an artist's songs/albums inside an artist's page. (12/14/20 | 2 Day)
 
    * If a user clicks an artist, it lists:
       * the artist name,
-      * a play button,
-      * the artist's most popular songs as a playlist, and
+      * a play button, (Bonus)
+      * the artist's most popular songs as a playlist, and (Bonus, Hardcode initially)
+      * about description, (Bonus)
       * the artist's albums.
    * If a user clicks on an album, it lists:
       * the album name,
@@ -36,7 +36,7 @@ _Spotify is a digital music subscription service. It has an enormous library of 
       * a play button, and
       * the songs that are part of the album as a playlist.
 
-  **Feature 3:** A user has access to all their playlists and liked songs. (12/16/20 | 1 Day)
+  **Feature 3:** A user has access to all their playlists and liked songs. (12/16/20 | 2 Day)
 
    * After a user clicks on a playlist or liked songs, the user should see all of the songs previously added.
       * The order of the songs will be from the most recent to the oldest song added.

@@ -4,13 +4,13 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 
 ## 1. Hosting on Heroku (12/07/20)
 
-2. New Account Creation, Login, Guest/Demo Login (12/08/20 | 2 Days)
+## 2. New Account Creation, Login, Guest/Demo Login (12/08/20 | 2 Days)
     * Users can sign up, sign in, log out
     * Users can use a demo login to try the site
     * Users can't use certain features without logging in (ex. listening to a song, adding a song to a playlist, etc.)
-3. Create Spotify Specific Features:
+## 3. Create Spotify Specific Features:
 
-    **Feature 1:** User can choose a song and listen to it using the music player. (12/10/20 | 2 Days)
+###     **Feature 1:** User can choose a song and listen to it using the music player. (12/10/20 | 2 Days)
       * There should be a/an:
            * play/pause button,
            * repeat playlist/repeat song button,
@@ -42,4 +42,4 @@ _Spotify is a digital music subscription service. It has an enormous library of 
      * The populated artists/albums need to be linked correctly.
      * The populated songs should play on the music player, once clicked.
 
-4. Production README (12/18/20 | 0.5 Day)
+## 4. Production README (12/18/20 | 0.5 Day)

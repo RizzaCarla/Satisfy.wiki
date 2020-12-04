@@ -2,6 +2,7 @@
   * `Main`
   * `playerComponent`
   * `navComponent`
+    * `PlaylistIndex`
 * `/login`
   * `SessionForm`
 * `/signup`
@@ -15,10 +16,15 @@
       * `ShowPlaylistResult`
 * `/artist/:artistId`
   * `PlaylistComponent`
-    *
+    * `SongsIndex`
+      * `SongsIndexItem`
   * `AlbumsComponent`
+    * `AlbumsIndex`
+      * `AlbumsIndexItem`
 * `/album/:albumId`
   * `PlaylistComponent`
+    * `SongsIndex`
+      * `SongsIndexItem`
 * `/collection/liked-songs`
   * `PlaylistComponent`
     * `SongsIndex`
@@ -31,5 +37,6 @@
       * `SongsIndexItem`
 * `/collection/queue`
   * `PlaylistComponent`
-    * `SongsIndex`
+    * `CurrentlyPlayingItem`
+    * `NextIndex`
       * `SongsIndexItem`

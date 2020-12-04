@@ -11,6 +11,7 @@
 | `created_at`      | datetime      | not null                           |
 | `updated_at`      | datetime      | not null                           |
 
+* `has_one`: main_playlist
 * `has_many`: playlists
 * `has_many`: likes
 * `has_many`: liked_playlists `through`: likes `source`: playlist
@@ -66,24 +67,32 @@
 |----------------------|-----------|------------------------------|
 | `id`                   | integer   | not null, primary key        |
 | `liked_song_id`        | integer   | not null, indexed, present   |
-| `liked_playlist_id`    | integer   | not null, indexed, present   |
+| `main_playlist_id`    | integer   | not null, indexed, present   |
 
 * `belongs_to`: playlist
 * `belongs_to`: song
-* `belongs_to`: album
 
-## `playlist`
+## `main_playlist`
 | **Column**         | **Data Type** | **Validations/Constraints**            |
 |----------------|-----------|------------------------------------|
 | `id`           | integer   | not null, primary key              |
-| `total_length` | integer   | not null, present                  |
+| `total_count`  | integer   | not null, present                  |
 | `playlist_name`| integer   | not null, present                  |
 | `author_id`    | integer   | not null, indexed, present, unique |
 * `belongs_to`: user
 * `has_many`: likes
 * `has_many`: songs `through`: likes
-* `total_length` references the length of all the songs in the playlist combined.
+* `total_count` references the number of songs in the playlist
 
+## `other_playlist`
+| **Column**         | **Data Type** | **Validations/Constraints**            |
+|----------------|-----------|------------------------------------|
+| `id`           | integer   | not null, primary key              |
+| `total_count`  | integer   | not null, present                  |
+| `playlist_name`| integer   | not null, present                  |
+| `author_id`    | integer   | not null, indexed, present, unique |
+* `belongs_to`: user
+* `total_count` references the number of songs in the playlist
 ---
 Bonus Additions:
 Artist:

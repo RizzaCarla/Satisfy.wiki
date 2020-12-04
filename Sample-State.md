@@ -58,12 +58,20 @@
         mainPlaylistId: 1
       }
     },
-    playlists: {
+    mainPlaylist: {
       1: {
         id: 1,
-        totalCount: 
+        totalCount: "88 songs",
         playlistName: "Playlist 5",
-        authorId: 4,
+        authorId: 4
+      }
+    },
+    otherPlaylists: {
+      1: {
+        id: 1,
+        totalCount: "39 songs",
+        playlistName: "Playlist 3",
+        authorId: 3
       }
     }
   },

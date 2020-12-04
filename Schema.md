@@ -12,7 +12,7 @@
 | `updated_at`      | datetime      | not null                           |
 
 * `has_one`: main_playlist
-* `has_many`: playlists
+* `has_many`: other_playlists
 * `has_many`: likes
 * `has_many`: liked_playlists `through`: likes `source`: playlist
 * `has_many`: liked_songs_playlist `through`: likes `source`: song

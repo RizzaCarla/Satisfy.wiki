@@ -95,6 +95,7 @@
 * `total_count` references the number of songs in the playlist
 ---
 Bonus Additions:
+
 Artist:
 * `has_many`: collaborations
 * `has_many`: songs `through`: albums

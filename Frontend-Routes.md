@@ -1,25 +1,35 @@
 * `/`
   * `Main`
-  * playerComponent
-  * navComponent
+  * `playerComponent`
+  * `navComponent`
 * `/login`
   * `SessionForm`
 * `/signup`
-  *` SessionForm`
+  * `SessionForm`
 * `/search`
   * `SearchComponent`
-    * ResultIndex
+    * `ResultIndex`
       * `ShowSongResult`
       * `ShowArtistResult`
       * `ShowAlbumResult`
       * `ShowPlaylistResult`
-* `/collection/playlists/new`
-   * `PlaylistForm`
+* `/artist/:artistId`
+  * `PlaylistComponent`
+    *
+  * `AlbumsComponent`
+* `/album/:albumId`
+  * `PlaylistComponent`
 * `/collection/liked-songs`
   * `PlaylistComponent`
-     * `SongsIndex`
-       * `SongsIndexItem`
+    * `SongsIndex`
+      * `SongsIndexItem`
+* `/collection/playlists/new`
+  * `PlaylistForm`
 * `/collection/playlists/:playlistId`
   * `PlaylistComponent`
-     * `SongsIndex`
-       * `SongsIndexItem`
+    * `SongsIndex`
+      * `SongsIndexItem`
+* `/collection/queue`
+  * `PlaylistComponent`
+    * `SongsIndex`
+      * `SongsIndexItem`

@@ -4,15 +4,18 @@
 ### `users`
 * `GET /api/users` - returns the user's library
 * `POST /api/users` - sign up
-### `session`
+### `sessions`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `playlists`
-* `GET /api/playlists` - returns relevant playlists (filtered by data/params)
-* `GET /api/playlists/:id` - returns playlist
-* `POST /api/playlists` - creates a playlist
-* `PATCH /api/playlists/:id` - edit a playlist
-* `DELETE /api/playlists/:id` - remove a playlist
+### `mainPlaylist`
+* `GET /api/mainPlaylist` - returns mainPlaylist
+* `PATCH /api/mainPlaylist/` - edit a mainPlaylist
+### `otherplaylists`
+* `GET /api/otherplaylists` - returns relevant otherplaylists (filtered by data/params)
+* `GET /api/otherplaylists/:id` - returns the otherplaylist
+* `POST /api/otherplaylists` - creates new otherplaylist
+* `PATCH /api/otherplaylists/:id` - edits the otherplaylist
+* `DELETE /api/otherplaylists/:id` - removes the otherplaylist
 ### `songs`
 * `GET /api/songs` - returns relevant song (filtered by data/params)
 * `GET /api/songs/:id` - returns song
@@ -22,6 +25,9 @@
 ### `artists`
 * `GET /api/artists` - returns relevant artist (filtered by data/params)
 * `GET /api/artists/:id` - returns artist
+### `likes`
+* `GET /api/likes` - returns relevant likes (filtered by data/params)
+* `GET /api/likes/:id` - returns likes
 ### `searches`
 * `GET /api/searches` - returns empty (filtered by data/params)
   * Bonus: returns genres

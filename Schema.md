@@ -8,16 +8,15 @@
 | `email`           | string        | not null, indexed, present, unique |
 | `session_token`   | string        | not null, indexed, present, unique |
 | `password_digest` | string        | not null, present                  |
-| `creator`         | boolean       | not null, inclusion in true/false  |
 | `created_at`      | datetime      | not null                           |
 | `updated_at`      | datetime      | not null                           |
 
 * `has_many`: playlists
 * `has_many`: likes
 * `has_many`: liked_playlists `through`: likes `source`: playlist
-* `has_many`: liked_album_playlist `through`: liked_songs_playlist `source`: album (UNSURE)
-  * when an album is liked, the playlist should populate all the songs of the album inside the new/current playlist.
 * `has_many`: liked_songs_playlist `through`: likes `source`: song
+* a user can like an album, but each song in the album will be liked instead.
+  * in return, an album's songs will be added to the playlist.
 
 ## `artist`
 | **Column**          | **Data Type** | **Validations/Constraints**            |
@@ -72,8 +71,6 @@
 * `belongs_to`: playlist
 * `belongs_to`: song
 * `belongs_to`: album
-* a user can like an album, but each song in the album will be liked instead.
-  * in return, an album's songs will be added to the playlist.
 
 ## `playlist`
 | **Column**         | **Data Type** | **Validations/Constraints**            |

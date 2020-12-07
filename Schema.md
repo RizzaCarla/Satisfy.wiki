@@ -44,7 +44,6 @@
 * `album_title` references the album name
 * `belongs_to`: artist
 * `has_many`: songs
-* `has_many`: likes
 
 ## `song`
 | **Column**          | **Data Type** | **Validations/Constraints**    |
@@ -67,7 +66,7 @@
 | **Column**             | **Data Type** | **Validations/Constraints**      |
 |----------------------|-----------|------------------------------|
 | `id`                  | integer   | not null, primary key        |
-| `liked_song_id`       | integer   | not null, indexed, present   |
+| `main_liked_song_id`       | integer   | not null, indexed, present   |
 | `main_playlist_id`    | integer   | not null, indexed, present   |
 
 * `belongs_to`: main_playlist
@@ -81,15 +80,15 @@
 | `playlist_name`| integer   | not null, present                  |
 | `author_id`    | integer   | not null, indexed, present, unique |
 * `belongs_to`: user
-* `has_many`: likes
-* `has_many`: songs `through`: likes
+* `has_many`: main_playlist_likes
+* `has_many`: songs `through`: main_playlist_likes
 * `total_count` references the number of songs in the playlist
 
 ## `other_playlist_likes`
 | **Column**             | **Data Type** | **Validations/Constraints**      |
 |----------------------|-----------|------------------------------|
 | `id`                  | integer   | not null, primary key        |
-| `liked_song_id`       | integer   | not null, indexed, present   |
+| `other_liked_song_id`       | integer   | not null, indexed, present   |
 | `other_playlist_id`   | integer   | not null, indexed, present   |
 
 * `belongs_to`: other_playlist
@@ -103,6 +102,8 @@
 | `playlist_name`| integer   | not null, present                  |
 | `author_id`    | integer   | not null, indexed, present, unique |
 * `belongs_to`: user
+* `has_many`: other_playlist_likes
+* `has_many`: songs `through`: other_playlist_likes
 * `total_count` references the number of songs in the playlist
 ---
 Bonus Additions:

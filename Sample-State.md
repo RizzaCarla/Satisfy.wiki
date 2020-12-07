@@ -51,7 +51,7 @@
         totalSongTime: "3:33"
       }
     },
-    likes: {
+    mainPlaylistLikes: {
       1: {
         id: 1,
         likedSongId: 1,
@@ -64,6 +64,13 @@
         totalCount: "88 songs",
         playlistName: "Playlist 5",
         authorId: 4
+      }
+    },
+    otherPlaylistLikes: {
+      1: {
+        id: 2,
+        likedSongId: 3,
+        otherPlaylistId: 4
       }
     },
     otherPlaylists: {

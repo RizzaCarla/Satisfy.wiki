@@ -54,7 +54,7 @@
     mainPlaylistLikes: {
       1: {
         id: 1,
-        likedSongId: 1,
+        mainLikedSongId: 1,
         mainPlaylistId: 1
       }
     },
@@ -69,7 +69,7 @@
     otherPlaylistLikes: {
       1: {
         id: 2,
-        likedSongId: 3,
+        otherLikedSongId: 3,
         otherPlaylistId: 4
       }
     },

@@ -25,7 +25,7 @@
   * `PlaylistComponent`
     * `SongsIndex`
       * `SongsIndexItem`
-* `/collection/liked-songs`
+* `/collection/mainPlaylist`
   * `PlaylistComponent`
     * `SongsIndex`
       * `SongsIndexItem`

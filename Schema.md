@@ -13,11 +13,6 @@
 
 * `has_one`: main_playlist
 * `has_many`: other_playlists
-* `has_many`: likes
-* `has_many`: liked_playlists `through`: likes `source`: playlist
-* `has_many`: liked_songs_playlist `through`: likes `source`: song
-* a user can like an album, but each song in the album will be liked instead.
-  * in return, an album's songs will be added to the playlist.
 
 ## `artist`
 | **Column**          | **Data Type** | **Validations/Constraints**            |
@@ -108,7 +103,10 @@
 ---
 Bonus Additions:
 * These features will be added at another time!
-
+Likes
+* a user can like an album, but each song in the album will be liked instead.
+  * in return, an album's songs will be added to the playlist.
+* a user can like a playlist and the playlist will be shown on their playlist list
 Artist:
 * `has_many`: collaborations
 * `has_many`: songs `through`: albums

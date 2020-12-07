@@ -56,13 +56,14 @@
 | `created_at`      | datetime  | not null                   |
 | `updated_at`      | datetime  | not null                   |
 
-* `has_many`: likes
+* `has_many`: main_playlist_likes
+* `has_many`: other_playlist_likes
 * `belongs_to`: album
 * `song_title` references the song name
 * `total_song_time` will be in seconds
 
 
-## `likes`
+## `main_playlist_likes`
 | **Column**             | **Data Type** | **Validations/Constraints**      |
 |----------------------|-----------|------------------------------|
 | `id`                  | integer   | not null, primary key        |
@@ -84,7 +85,7 @@
 * `has_many`: songs `through`: likes
 * `total_count` references the number of songs in the playlist
 
-## `additions`
+## `other_playlist_likes`
 | **Column**             | **Data Type** | **Validations/Constraints**      |
 |----------------------|-----------|------------------------------|
 | `id`                  | integer   | not null, primary key        |

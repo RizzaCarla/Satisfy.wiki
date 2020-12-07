@@ -65,11 +65,11 @@
 ## `likes`
 | **Column**             | **Data Type** | **Validations/Constraints**      |
 |----------------------|-----------|------------------------------|
-| `id`                   | integer   | not null, primary key        |
-| `liked_song_id`        | integer   | not null, indexed, present   |
+| `id`                  | integer   | not null, primary key        |
+| `liked_song_id`       | integer   | not null, indexed, present   |
 | `main_playlist_id`    | integer   | not null, indexed, present   |
 
-* `belongs_to`: playlist
+* `belongs_to`: main_playlist
 * `belongs_to`: song
 
 ## `main_playlist`
@@ -83,6 +83,16 @@
 * `has_many`: likes
 * `has_many`: songs `through`: likes
 * `total_count` references the number of songs in the playlist
+
+## additions
+| **Column**             | **Data Type** | **Validations/Constraints**      |
+|----------------------|-----------|------------------------------|
+| `id`                  | integer   | not null, primary key        |
+| `liked_song_id`       | integer   | not null, indexed, present   |
+| `other_playlist_id`   | integer   | not null, indexed, present   |
+
+* `belongs_to`: other_playlist
+* `belongs_to`: song
 
 ## `other_playlist`
 | **Column**         | **Data Type** | **Validations/Constraints**            |

@@ -23,7 +23,7 @@ _Spotify is a digital music subscription service. It has an enormous library of 
 
    * If a user clicks an artist, it lists:
       * the artist name,
-      * the artist's most popular songs as a playlist, and (Bonus, Hardcode initially)
+      * the artist's most popular songs as a playlist, and (Hardcode initially)
       * the artist's albums.
    * If a user clicks on an album, it lists:
       * the album name,

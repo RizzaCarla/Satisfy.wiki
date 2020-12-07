@@ -84,7 +84,7 @@
 * `has_many`: songs `through`: likes
 * `total_count` references the number of songs in the playlist
 
-## additions
+## `additions`
 | **Column**             | **Data Type** | **Validations/Constraints**      |
 |----------------------|-----------|------------------------------|
 | `id`                  | integer   | not null, primary key        |

@@ -83,7 +83,7 @@
 | **Column**            |**Data Type**| **Validations/Constraints**|
 |-----------------------|-----------|------------------------------|
 | `id`                  | integer   | not null, primary key        |
-| `other_liked_song_id  | integer   | not null, indexed, present   |
+| `other_liked_song_id` | integer   | not null, indexed, present   |
 | `other_playlist_id`   | integer   | not null, indexed, present   |
 
 * `belongs_to`: other_playlist

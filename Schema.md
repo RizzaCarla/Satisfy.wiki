@@ -41,14 +41,14 @@
 * `has_many`: songs
 
 ## `song`
-| **Column**          | **Data Type** | **Validations/Constraints**    |
-|-----------------|-----------|----------------------------|
-| `id`              | integer   | not null, primary key      |
-| `album_id`        | string    | not null, indexed, present |
-| `song_title`      | string    | not null, indexed, present |
-| `total_song_time` | integer   | not null, indexed, present |
-| `created_at`      | datetime  | not null                   |
-| `updated_at`      | datetime  | not null                   |
+| **Column**            | **Data Type** | **Validations/Constraints**    |
+|-------------------|-----------|----------------------------------------|
+| `id`              | integer   | not null, primary key                  |
+| `album_id`        | string    | not null, indexed, present, unique     |
+| `song_title`      | string    | not null, indexed, present             |
+| `total_song_time` | integer   | not null, indexed, present             |
+| `created_at`      | datetime  | not null                               |
+| `updated_at`      | datetime  | not null                               |
 
 * `has_many`: main_playlist_likes
 * `has_many`: other_playlist_likes

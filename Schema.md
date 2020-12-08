@@ -18,7 +18,7 @@
 | **Column**          | **Data Type** | **Validations/Constraints**            |
 |-------------------|-----------|------------------------------------|
 | `id`              | integer   | not null, primary key              |
-| `artist_name`     | string    | not null, indexed                  |
+| `artist_name`     | string    | not null, indexed, present, unique |
 | `created_at`      | datetime  | not null                           |
 | `updated_at`      | datetime  | not null                           |
 

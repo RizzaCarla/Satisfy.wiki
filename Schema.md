@@ -45,8 +45,8 @@
 |-------------------|-----------|----------------------------------------|
 | `id`              | integer   | not null, primary key                  |
 | `album_id`        | integer   | not null, indexed, present, unique     |
-| `song_title`      | string    | not null, indexed, present             |
 | `total_song_time` | integer   | not null, indexed, present             |
+| `song_title`      | string    | not null, indexed, present             |
 | `created_at`      | datetime  | not null                               |
 | `updated_at`      | datetime  | not null                               |
 
@@ -58,10 +58,10 @@
 
 
 ## `main_playlist_likes`
-| **Column**             | **Data Type** | **Validations/Constraints**      |
-|----------------------|-----------|------------------------------|
+| **Column**            | **Data Type** | **Validations/Constraints**  |
+|-----------------------|-----------|------------------------------|
 | `id`                  | integer   | not null, primary key        |
-| `main_liked_song_id`       | integer   | not null, indexed, present   |
+| `main_liked_song_id`  | integer   | not null, indexed, present   |
 | `main_playlist_id`    | integer   | not null, indexed, present   |
 
 * `belongs_to`: main_playlist
@@ -71,8 +71,8 @@
 | **Column**         | **Data Type** | **Validations/Constraints**            |
 |----------------|-----------|------------------------------------|
 | `id`           | integer   | not null, primary key              |
-| `total_count`  | integer   | not null, present                  |
-| `playlist_name`| integer   | not null, present                  |
+| `total_count`  | integer   | not null, indexed, present         |
+| `playlist_name`| integer   | not null, indexed, present         |
 | `author_id`    | integer   | not null, indexed, present, unique |
 * `belongs_to`: user
 * `has_many`: main_playlist_likes

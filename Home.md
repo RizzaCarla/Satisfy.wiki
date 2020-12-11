@@ -1,5 +1,7 @@
 Welcome to the Satisfy wiki!
 
+Feel free to check out [Satisfy Live](https://satisfy-your-music-cravings.herokuapp.com/#/)!
+
 # Satisfy Design
 
 * [MVP List](https://github.com/RizzaCarla/Satisfy/wiki/MVP-List)

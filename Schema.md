@@ -30,12 +30,10 @@
 |--------------------|-----------|----------------------------|
 | `id`               | integer   | not null, primary key      |
 | `album_title`      | string    | not null, indexed, present |
-| `total_album_time` | integer   | not null, indexed, present |
 | `artist_id`        | integer   | not null, indexed, present |
 | `created_at`       | datetime  | not null                   |
 | `updated_at`       | datetime  | not null                   |
 
-* `total_album_time` will be in seconds
 * `album_title` references the album name
 * `belongs_to`: artist
 * `has_many`: songs
@@ -45,7 +43,7 @@
 |-------------------|-----------|----------------------------------------|
 | `id`              | integer   | not null, primary key                  |
 | `album_id`        | integer   | not null, indexed, present, unique     |
-| `total_song_time` | integer   | not null, indexed, present             |
+| `total_song_time` | string    | not null, indexed, present             |
 | `song_title`      | string    | not null, indexed, present             |
 | `created_at`      | datetime  | not null                               |
 | `updated_at`      | datetime  | not null                               |
@@ -54,7 +52,7 @@
 * `has_many`: other_playlist_likes
 * `belongs_to`: album
 * `song_title` references the song name
-* `total_song_time` will be in seconds
+* `total_song_time` will be a string. minutes and seconds are separated by ":".
 
 
 ## `main_playlist_likes`

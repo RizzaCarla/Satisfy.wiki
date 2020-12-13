@@ -27,13 +27,11 @@
       1: {
         id: 1,
         albumTitle: "Ylang Ylang EP",
-        totalAlbumTime: "22 mins 22 secs",
         artistId: 1
       },
       2: {
         id: 2,
         albumTitle: "(((2)))",
-        totalAlbumTime: "33 mins 33 secs",
         artistId: 2
       }
     },

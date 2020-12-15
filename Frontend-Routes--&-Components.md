@@ -14,17 +14,20 @@
       * `ShowArtistResult`
       * `ShowAlbumResult`
       * `ShowPlaylistResult`
-* `/artist/:artistId`
+* `/artists/:artistId`
   * `PlaylistComponent`
     * `SongsIndex`
       * `SongsIndexItem`
   * `AlbumsComponent`
     * `AlbumsIndex`
       * `AlbumsIndexItem`
-* `/album/:albumId`
+* `/albums/:albumId`
   * `PlaylistComponent`
     * `SongsIndex`
       * `SongsIndexItem`
+* `/songs/:songId`
+  * `SongsIndex`
+    * `SongsIndexItem`
 * `/collection/mainPlaylist`
   * `PlaylistComponent`
     * `SongsIndex`

@@ -7,5 +7,5 @@ Feel free to check out [Satisfy Live](https://satisfy-your-music-cravings.heroku
 * [MVP List](https://github.com/RizzaCarla/Satisfy/wiki/MVP-List)
 * [Schema](https://github.com/RizzaCarla/Satisfy/wiki/Schema)
 * [Sample State](https://github.com/RizzaCarla/Satisfy/wiki/Sample-State)
-* [Backend Routes & Components](https://github.com/RizzaCarla/Satisfy/wiki/Backend-Routes)
-* [FrontEnd Routes](https://github.com/RizzaCarla/Satisfy/wiki/Frontend-Routes--&-Components)
+* [Backend Routes](https://github.com/RizzaCarla/Satisfy/wiki/Backend-Routes)
+* [FrontEnd Routes & Components](https://github.com/RizzaCarla/Satisfy/wiki/Frontend-Routes--&-Components)

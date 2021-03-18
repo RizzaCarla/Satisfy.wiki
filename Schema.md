@@ -54,7 +54,7 @@
 * `song_title` references the song name
 * `total_song_time` will be a string. minutes and seconds are separated by ":".
 
-Likes
+## `like`
 | **Column**          | **Data Type** | **Validations/Constraints** |
 |-----------------|-----------|-------------------------|
 | `id`            | integer   | not null, primary key   |

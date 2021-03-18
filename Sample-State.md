@@ -49,37 +49,18 @@
         totalSongTime: "3:33"
       }
     },
-    mainPlaylistLikes: {
+    likes: {
       1: {
         id: 1,
-        mainLikedSongId: 1,
-        mainPlaylistId: 1
-      }
-    },
-    mainPlaylist: {
-      1: {
+        likeable_type: 'Song',
+        likeable_id: 1
+      },
+      2: {
         id: 1,
-        totalCount: "88 songs",
-        playlistName: "Playlist 5",
-        authorId: 4
+        likeable_type: 'Artist',
+        likeable_id: 1
       }
     },
-    otherPlaylistLikes: {
-      1: {
-        id: 2,
-        otherLikedSongId: 3,
-        otherPlaylistId: 4
-      }
-    },
-    otherPlaylists: {
-      1: {
-        id: 1,
-        totalCount: "39 songs",
-        playlistName: "Playlist 3",
-        authorId: 3
-      }
-    }
-  },
   errors: {
     login: ["Incorrect username/password combination"]
   },

@@ -1,45 +1,39 @@
-* `/`
-  * `Main`
-  * `playerComponent`
+* `/us`
+  * `musicPlayerComponent`
   * `navComponent`
-    * `PlaylistIndex`
-* `/login`
+* `/home` - discover songs
+  * `Home`
+* `/login` - login
   * `SessionForm`
-* `/signup`
+* `/signup` - signup
   * `SessionForm`
-* `/search`
-  * `SearchComponent`
-    * `ResultIndex`
-      * `ShowSongResult`
-      * `ShowArtistResult`
-      * `ShowAlbumResult`
-      * `ShowPlaylistResult`
-* `/artists/:artistId`
-  * `PlaylistComponent`
-    * `SongsIndex`
-      * `SongsIndexItem`
-  * `AlbumsComponent`
-    * `AlbumsIndex`
-      * `AlbumsIndexItem`
-* `/albums/:albumId`
-  * `PlaylistComponent`
-    * `SongsIndex`
-      * `SongsIndexItem`
-* `/songs/:songId`
-  * `SongsIndex`
-    * `SongsIndexItem`
-* `/collection/mainPlaylist`
-  * `PlaylistComponent`
-    * `SongsIndex`
-      * `SongsIndexItem`
-* `/collection/playlists/new`
-  * `PlaylistForm`
-* `/collection/playlists/:playlistId`
-  * `PlaylistComponent`
-    * `SongsIndex`
-      * `SongsIndexItem`
-* `/collection/queue`
-  * `PlaylistComponent`
-    * `CurrentlyPlayingItem`
-    * `NextIndex`
-      * `SongsIndexItem`
+* `/library` - show liked albums and liked artists
+  * `Library`
+* `/search` - search and show search results
+  * `Search`
+    * SearchResult
+      * `SearchSongIndexItem`
+      * `SearchAlbumIndexItem`
+      * `SearchArtistIndexItem`
+* `/artists/:artistId` - show artist
+  * `ArtistIndex`
+  * `ArtistIndexItem`
+  * `ArtistShowHeader`
+  * `ArtistShowPlaylist`
+  * `ArtistShow`
+* `/albums/:albumId` - show album
+  * `AlbumIndex`
+  * `AlbumIndexItem`
+  * `AlbumShowHeader`
+  * `AlbumShowPlaylist`
+  * `AlbumShow`
+* `/songs/:songId` - show song
+  * `SongIndex`
+  * `SongIndexItem`
+  * `SongShowHeader`
+  * `SongShowPlaylist`
+  * `SongShow`
+* `/liked-songs - show liked songs
+  * `LikedSongs`
+  * `LikedSongsPlaylist`
+  * `LikedSongsHeader`

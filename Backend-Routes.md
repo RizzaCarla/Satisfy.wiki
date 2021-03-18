@@ -14,16 +14,11 @@
 * `PATCH /api/likes/:id` - edits an existing like
 * `DELETE /api/likes/:id` - deletes an existing like
 ### `songs`
-* `GET /api/songs` - returns relevant song (filtered by data/params)
+* `GET /api/songs` - returns relevant song or returns a list of songs filtered by data/params
 * `GET /api/songs/:id` - returns song
 ### `albums`
-* `GET /api/albums` - returns relevant album (filtered by data/params)
+* `GET /api/albums` - returns relevant album or returns a list of albums filtered by data/params
 * `GET /api/albums/:id` - returns album
 ### `artists`
-* `GET /api/artists` - returns relevant artist (filtered by data/params)
+* `GET /api/artists` - returns relevant artist or returns a list of artists filtered by data/params
 * `GET /api/artists/:id` - returns artist
-
-### `searches`
-* `GET /api/searches` - returns empty (filtered by data/params)
-  * Bonus: returns genres
-* `GET /api/searches/${search_value}` - returns artist

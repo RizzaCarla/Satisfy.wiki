@@ -56,3 +56,10 @@
 
 Likes
 * a user can like an album, artist, song, and will be added to their respective pages
+| Column          | Data Type | Validations/Constraints |
+|-----------------|-----------|-------------------------|
+| `id`            | integer   | not null, primary key   |
+| `likeable_type` | string    | not null                |
+| `likeable_id`   | bitint    | not null                |
+| `created_at`    | datetime  | not null                |
+| `updated_at`    | datetime  | not null                |

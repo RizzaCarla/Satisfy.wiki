@@ -7,15 +7,12 @@
 ### `sessions`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `mainPlaylist`
-* `GET /api/mainPlaylist` - returns mainPlaylist
-* `PATCH /api/mainPlaylist/` - edit a mainPlaylist
-### `otherPlaylists`
-* `GET /api/otherplaylists` - returns relevant otherplaylists (filtered by data/params)
-* `GET /api/otherplaylists/:id` - returns the otherplaylist
-* `POST /api/otherplaylists` - creates new otherplaylist
-* `PATCH /api/otherplaylists/:id` - edits the otherplaylist
-* `DELETE /api/otherplaylists/:id` - removes the otherplaylist
+### `likes`
+* `GET /api/likes/` - returns the specific like
+* `GET /api/likes/:id` - returns all the likes 
+* `POST /api/likes` - creates a new like
+* `PATCH /api/likes/:id` - edits an existing like
+* `DELETE /api/likes/:id` - deletes an existing like
 ### `songs`
 * `GET /api/songs` - returns relevant song (filtered by data/params)
 * `GET /api/songs/:id` - returns song
@@ -25,14 +22,7 @@
 ### `artists`
 * `GET /api/artists` - returns relevant artist (filtered by data/params)
 * `GET /api/artists/:id` - returns artist
-### `mainPlaylistLikes`
-* `POST /api/mainPlaylistLikes` - creates new mainPlaylistLike
-* `PATCH /api/mainPlaylistLikes/:id` - edits the mainPlaylistLike
-* `DELETE /api/mainPlaylistLikes/:id` - removes the mainPlaylistLike
-### `otherPlaylistLikes`
-* `POST /api/otherPlaylistLikes` - creates new otherPlaylistLike
-* `PATCH /api/otherPlaylistLikes/:id` - edits the otherPlaylistLike
-* `DELETE /api/otherPlaylistLikes/:id` - removes the otherPlaylistLike
+
 ### `searches`
 * `GET /api/searches` - returns empty (filtered by data/params)
   * Bonus: returns genres
